@@ -46,7 +46,7 @@ while running and gui.Parent do
     local target
 
     for _, obj in ipairs(workspace:GetDescendants()) do
-        if string.find(string.lower(obj.Name), "husky") then
+        if string.lower(obj.Name) == "hail husky") then
             if obj:IsA("BasePart") then
                 target = obj
                 break
